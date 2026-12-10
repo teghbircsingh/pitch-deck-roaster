@@ -27,5 +27,3 @@ Upload a startup pitch deck (PDF) and get the feedback a VC partner would give b
 ## Deploy for free
 Push this repo to GitHub, then go to [share.streamlit.io](https://share.streamlit.io), connect the repo and pick `app.py`. Add `XAI_API_KEY` under the app's **Secrets**.
 
----
-Built with Claude Code.
